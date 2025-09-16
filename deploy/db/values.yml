@@ -1,0 +1,10 @@
+auth:
+  rootUser: galaxy_admin
+  rootPass: galaxis-gefecht-WebE-2024
+  usernames: [galaxy_user]
+  passwords: [WebE-2024]
+  databases: [galaxy]
+resources:
+  limits:
+    cpu: 1000m
+    memory: 1024Mi

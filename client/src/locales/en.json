@@ -1,0 +1,41 @@
+{
+    "messages": {
+        "loading": "Loading..."
+    },
+    "titles": {
+        "demo": "Demo!!",
+        "start": "Start!!",
+        "game": "Game!!"
+    },
+    "socketState": {
+        "connected": "Connected to server: "
+    },
+    "chat": {
+        "message": "Message",
+        "lobby": "lobby",
+        "opponent": "opponent"
+    },
+    "group": {
+        "joinGroup": "Join group {groupname}",
+        "roles": "Roles"
+    },
+    "rooms": {
+        "allRooms": "all rooms",
+        "inRoom": "in room: ",
+        "create": "create new room",
+        "username": "username",
+        "userId": "current user id",
+        "save": "save",
+        "lobbyId": "game lobby ID",
+        "totalUsers": " / 2 Users"
+    },
+    "game": {
+        "currentLevel": "Level: ",
+        "gameOver": "Game over!",
+        "win": "You won!",
+        "lose": "You lost!",
+        "playAgain": "Play again",
+        "leave": "Leave game",
+        "revenge": "Your opponent wants revenge"
+    }
+}

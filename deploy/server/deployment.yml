@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: server
+  namespace: galaxis-gefecht
+  labels:
+    app: server-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: server-service
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: server-service
+    spec:
+      containers:
+        - name: server-service
+          image: streitbegasoftch/galaxis-gefecht-server:1.0.0
+          imagePullPolicy: Always
+          resources:
+            limits:
+              memory: 256Mi
+              cpu: 750m
+          ports:
+            - containerPort: 3000
+          # livenessProbe:
+          #   httpGet:
+          #     path: /server/
+          #     port: 3000
+          #     scheme: HTTP
+          #   failureThreshold: 3
+          #   periodSeconds: 30
+          # readinessProbe:
+          #   httpGet:
+          #     path: /server/
+          #     port: 3000
+          #     scheme: HTTP
+          #   failureThreshold: 3
+          #   periodSeconds: 30
